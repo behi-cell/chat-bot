@@ -6,8 +6,8 @@ from aiogram.filters import Command, CommandStart
 from openai import AsyncOpenAI
 
 # Вставьте свои ключи сюда (или задайте их в Environment Variables на Render)
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "ВАШ_ТОКЕН_ОТ_BOTFATHER")
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "ВАШ_КЛЮЧ_OPENROUTER")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "9021949446:AAHRhszBhn8_VrRNcPs5zkMb9-wXNmU6mkE")
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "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")
 
 client = AsyncOpenAI(
     base_url="https://openrouter.ai",
