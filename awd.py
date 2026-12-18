@@ -10,7 +10,7 @@ TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "9021949446:AAHRhszBhn8_VrRNcPs5zkM
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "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")
 
 client = AsyncOpenAI(
-    base_url="https://openrouter.ai",
+    base_url="https://openrouter.ai/api/v1",
     api_key=OPENROUTER_API_KEY,
 )
 
